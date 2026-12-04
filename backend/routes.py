@@ -78,7 +78,7 @@ def get_song_by_id(id):
     """return the song with the given id"""
     song = db.songs.find_one({"id": id})
     if not song:
-        return {"message": f"song with id {id} not found"}, 404
+        return {"message": "song with id not found"}, 404
     return parse_json(song), 200
 
 
